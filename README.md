@@ -1,8 +1,6 @@
 # Xenlyxin
 
-A project aiming to recreate the Xbox 360 dashboards for accurate and functional use on PC.
-
----
+![banner](https://xenon.cinnaminin.dev/xenlyxin/assets/branding/banner.png)
 
 ## Current Project
 
