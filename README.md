@@ -11,6 +11,11 @@ The project is being coded in HTML/JS/CSS as the frontend, as I do not have much
 
 After the projects release, any forks or changes to the code is allowed, with credit to this project and on the terms that you will not try to make money from it. If you have revisions of the project you think would be fit for the main branch, do not be afraid to share, as if I see use or fit I will contact you first and add the code.
 
+If you would like to see some previews or progress, visit [Xenlyxin Preview(s)](https://xenon.cinnaminin.dev/xenlyxin/preview)!
+Previews are not final and can change, but exist so you have *something* of the project to keep you fed :)
+
+Previews can also only be the frontend with no backend work, so if you see a "polished" version of something, assume that it doesn't actually function for the most part, but that it will soon!
+
 **Long Live The Xenon!**
 
 [^1]: The **NXE** (**N**ew **X**box **E**xperience) dashboard revision was a major redesign released on November 19, 2008. This update redesigned the entire dashboard, and almost every other UI aspect of the Xbox 360 software. This dashboard was replaced by the Kinect dashboard.
