@@ -14,6 +14,8 @@ The official website and all official services will ALWAYS be at xenlyxin.com or
 
 **Long Live The Xenon!**
 
+<sub>THIS PROJECT IS NOT AFFILIATED WITH XBOX OR MICROSOFT IN ANY WAY.</sub>
+
 [^1]: The **NXE** (**N**ew **X**box **E**xperience) dashboard revision was a major redesign released on November 19, 2008. This update redesigned the entire dashboard, and almost every other UI aspect of the Xbox 360 software. This dashboard was replaced by the Kinect dashboard.
 Spans 2.0.7357.0 - 2.0.9199.0
 [^2]: The **Blades** dashboard revision was the original, very first dashboard and software UI for the Xbox 360. All launch-day consoles shipped with this revision. This dashboard was replaced by the NXE revision.
